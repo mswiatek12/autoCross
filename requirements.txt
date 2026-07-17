@@ -1,0 +1,34 @@
+# AutoCross Engine - Requirements
+
+## Core Dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+sqlalchemy==2.0.23
+aiosqlite==0.19.0
+
+## Database & ORM
+asyncpg==0.29.0  # PostgreSQL driver
+alembic==1.12.1  # Database migrations
+
+## External APIs
+httpx==0.25.1  # Async HTTP client for VIN decoder
+
+## Type Checking & Validation
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+## Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+pytest-httpx==0.25.0
+
+## Code Quality
+mypy==1.7.1
+black==23.12.0
+flake8==6.1.0
+isort==5.13.2
+
+## Development
+python-dotenv==1.0.0
+

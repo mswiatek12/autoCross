@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    container_name: autocross-engine
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite+aiosqlite:///./autocross.db
+      - DEBUG=true
+    volumes:
+      - .:/app
+      - /app/__pycache__
+    command: python main.py
+
+  # Optional: PostgreSQL database (uncomment to use)
+  # db:
+  #   image: postgres:15-alpine
+  #   container_name: autocross-db
+  #   environment:
+  #     POSTGRES_DB: autocross
+  #     POSTGRES_USER: autocross_user
+  #     POSTGRES_PASSWORD: autocross_pass
+  #   ports:
+  #     - "5432:5432"
+  #   volumes:
+  #     - postgres_data:/var/lib/postgresql/data
+  #
+  # volumes:
+  #   postgres_data:
+
