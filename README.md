@@ -1,8 +1,8 @@
-# 🚗 AutoCross Engine
+#AutoCross Engine
 
 **System wyszukiwania zamienników części samochodowych** zbudowany na **Architekturze Heksagonalnej** (Ports and Adapters).
 
-## 📋 Spis Treści
+## Spis Treści
 
 - [Cechy](#cechy)
 - [Architektura](#architektura)
@@ -13,7 +13,7 @@
 - [Struktura Projektu](#struktura-projektu)
 - [Technologie](#technologie)
 
-## ✨ Cechy
+## Cechy
 
 ✅ **Architektura Heksagonalna** - czysta separacja domeny od infrastruktury
 ✅ **Testy bez bazy danych** - FakeRepository dla szybkich testów jednostkowych
@@ -22,7 +22,7 @@
 ✅ **Ścisłe typowanie** - type hints wszędzie, przygotowana integracja z MyPy
 ✅ **Domain-Driven Design** - logika biznesowa niezależna od technologii
 
-## 🏗️ Architektura
+## Architektura
 
 ```
 ┌──────────────────────────────────────────────────────────┐
@@ -42,12 +42,12 @@
 ```
 
 ### Reguła Zależności
-- ✅ API → Application → Domain
-- ✅ Infrastructure → Domain (implementuje porty)
+- API → Application → Domain
+- Infrastructure → Domain (implementuje porty)
 - ❌ Domain NIE importuje Infrastructure
 - ❌ Domain NIE zależy od FastAPI/SQLAlchemy
 
-## 📦 Instalacja
+## Instalacja
 
 ### Wymagania
 - Python 3.11+
@@ -75,7 +75,7 @@ poetry install
 cp .env.example .env
 ```
 
-## 🚀 Uruchomienie
+## Uruchomienie
 
 ### Development
 
@@ -96,7 +96,7 @@ python autocross_engine/main.py
 uvicorn autocross_engine.infrastructure.web.api:app --reload --host 0.0.0.0 --port 8000
 ```
 
-## 🧪 Testy
+## Testy
 
 ### Testy jednostkowe (Domain)
 
@@ -221,7 +221,7 @@ GET /api/v1/parts/category/{category}
 }
 ```
 
-## 📁 Struktura Projektu
+## Struktura Projektu
 
 ```
 autocross_engine/
@@ -274,7 +274,7 @@ autocross_engine/
 └── README.md                  # Ten plik
 ```
 
-## 🛠️ Technologie
+## Technologie
 
 | Warstwa | Technologia | Wersja |
 |---------|------------|--------|
@@ -287,7 +287,7 @@ autocross_engine/
 | Testing | pytest, pytest-asyncio | 7.4+, 0.21+ |
 | Type Checking | MyPy | 1.7+ |
 
-## 📚 Najważniejsze Koncepty
+## Najważniejsze Koncepty
 
 ### Port (Interface)
 ```python
@@ -322,7 +322,7 @@ class FindSubstitutesUseCase:
 ```
 **Orkiestracja** - łączy komponenty do wykonania konkretnego scenariusza.
 
-## 🔄 Przepływ Żądania
+## Przepływ Żądania
 
 ```
 1. HTTP Request (GET /api/v1/parts/P001/substitutes?vin=...)
